@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trilingo</title>
+<noscript><meta http-equiv="refresh" content="0; url=sk/index.html"></noscript>
+<script>
+  (function () {
+    var langs = ["sk","en","es"], pick = langs[0];
+    try {
+      var prefs = navigator.languages || [navigator.language || ''];
+      for (var i = 0; i < prefs.length; i++) {
+        var p = String(prefs[i]).slice(0, 2).toLowerCase();
+        if (p === 'cs') p = 'sk';
+        if (p === 'ca' || p === 'gl' || p === 'eu') p = 'es';
+        if (langs.indexOf(p) !== -1) { pick = p; break; }
+      }
+    } catch (e) {}
+    location.replace(pick + '/index.html');
+  })();
+</script>
+</head>
+<body><p><a href="sk/index.html">Trilingo (SK)</a> · <a href="en/index.html">Trilingo (EN)</a> · <a href="es/index.html">Trilingo (ES)</a></p></body>
+</html>

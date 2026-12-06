@@ -1,0 +1,10 @@
+{
+  "name": "trilingo-blog",
+  "private": true,
+  "description": "Dvojjazyčný blog – recepty, denník, tehotenstvo a trojjazyčné deti.",
+  "scripts": {
+    "build": "node blog.js build",
+    "watch": "node blog.js watch",
+    "new": "node blog.js new"
+  }
+}

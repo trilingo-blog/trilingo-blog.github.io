@@ -1,0 +1,57 @@
+{
+  "author": "Kixy",
+  "languages": {
+    "sk": {
+      "label": "SK",
+      "locale": "sk-SK",
+      "title": "Trilingo",
+      "tagline": "Halušky, paella a tri jazyky pod jednou strechou. Niekedy aj v jednej vete."
+    },
+    "en": {
+      "label": "EN",
+      "locale": "en-GB",
+      "title": "Trilingo",
+      "tagline": "Dumplings, paella and three languages under one roof. Sometimes in one sentence."
+    },
+    "es": {
+      "label": "ES",
+      "locale": "es-ES",
+      "title": "Trilingo",
+      "tagline": "Halušky, paella y tres idiomas bajo un mismo techo. A veces, en la misma frase."
+    }
+  },
+  "categories": {
+    "recipes": {
+      "emoji": "🍲", "sk": "Recepty", "en": "Recipes", "es": "Recetas",
+      "desc": {
+        "sk": "Keď sa halušky zoznámia s paellou. Jednoduché recepty, ktoré zvládneš aj jednou rukou.",
+        "en": "Where dumplings meet paella. Simple recipes you can make one-handed.",
+        "es": "Donde los halušky conocen a la paella. Recetas sencillas que puedes hacer con una mano."
+      }
+    },
+    "diary": {
+      "emoji": "📔", "sk": "Denník", "en": "Diary", "es": "Diario",
+      "desc": {
+        "sk": "Bežné dni, nebežné situácie. Občas dojemné, väčšinou smiešne.",
+        "en": "Ordinary days, not-so-ordinary moments. Sometimes touching, mostly funny.",
+        "es": "Días normales, momentos no tan normales. A veces tiernos, casi siempre graciosos."
+      }
+    },
+    "pregnancy": {
+      "emoji": "🤰", "sk": "Tehotenstvo", "en": "Pregnancy", "es": "Embarazo",
+      "desc": {
+        "sk": "Chute na uhorky o polnoci a ďalšie vedecky nepotvrdené poznatky.",
+        "en": "Midnight pickle cravings and other scientifically unconfirmed findings.",
+        "es": "Antojos de pepinillos a medianoche y otros hallazgos sin confirmar por la ciencia."
+      }
+    },
+    "languages": {
+      "emoji": "🗣️", "sk": "Trojjazyčné deti", "en": "Trilingual kids", "es": "Niños trilingües",
+      "desc": {
+        "sk": "Ja po slovensky, polovička po španielsky, spolu po anglicky. Čo by sa mohlo pokaziť?",
+        "en": "Me in Slovak, my other half in Spanish, both of us in English. What could possibly go wrong?",
+        "es": "Yo en eslovaco, mi media naranja en español, juntos en inglés. ¿Qué podría salir mal?"
+      }
+    }
+  }
+}
