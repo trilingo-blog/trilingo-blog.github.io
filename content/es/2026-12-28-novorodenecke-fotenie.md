@@ -26,7 +26,7 @@ Pues para eso ya es tarde. La bebé ya está aquí y tiene seis días. Y lo mejo
 
 Escribí primero a una fotógrafa y luego a otras dos, por si de casualidad les quedaba algún hueco. Gracias a Dios, una muy amable nos ofreció el día antes de Navidad. Acepté encantada y solo pregunté qué teníamos que preparar nosotros.
 
-En mi cabeza tenía un plan clarísimo: nuestra pequeña es una bebé buenísima, le das de comer, le cambias el pañal y duerme tres horas seguidas.
+En mi cabeza tenía un plan clarísimo: Malinka (así la llamamos) es una bebé buenísima, le das de comer, le cambias el pañal y duerme tres horas seguidas.
 
 ERROR.
 
@@ -34,13 +34,13 @@ ERROR.
 
 Justo ese día nuestra bebé tranquilita se convirtió en una bebé insomne y ruidosa que no quería colaborar por nada del mundo.
 
-**Intento n.º 1:** Vamos a ponerla en un fular. En cuanto la fotógrafa la desvistió, la pequeña le hizo pis encima. Y a lo grande, por todas partes. Por suerte, la fotógrafa venía claramente preparada para estas cosas y tenía ropa para cambiarse.
+**Intento n.º 1:** Vamos a ponerla en un fular. En cuanto la fotógrafa la desvistió, la pequeña le hizo pis encima. Y con todo el arte: se lo dejó todo en la entrepierna. Por suerte, la fotógrafa venía claramente preparada para estas cosas y tenía ropa para cambiarse.
 
 **Intento n.º 2:** Otro fular. Estaba bien envuelta, pero nerviosísima, así que pensamos que lo mejor sería darle un poco de leche. Y, cómo no: en cuanto se acurrucó, empezó a hacer caca. Fuera fular.
 
 La fotógrafa se lo tomó todo con humor. A mí me dio un poco de vergüenza y supongo que el cansancio también hizo lo suyo.
 
-**Intento n.º 3:** La pequeña seguía despierta y no había manera de que se durmiera. Así que intentamos hacer al menos algunas fotos con nosotros. Los padres, como plan B.
+**Intento n.º 3:** Malinka seguía despierta y no había manera de que se durmiera. Así que intentamos hacer al menos algunas fotos con nosotros. Los padres, como plan B.
 
 **Intento n.º 4:** ¡Y por fin llegó el sueño! Le tocó a otro fular y POR FIN a esas fotos adorables de bebé. Este fular también lo llenó de caca.
 

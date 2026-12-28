@@ -26,7 +26,7 @@ Well, too late for that. The baby is here and she's six days old. And the best p
 
 I messaged one photographer, then two more, asking whether by any chance they had a free slot. Thank God, one kind photographer offered us the day before Christmas. I happily said yes and just asked what we needed to prepare on our side.
 
-In my head I had a clear plan: our little one is a good baby, feed her, change her and she'll sleep for three hours.
+In my head I had a clear plan: Malinka (her nickname) is a good baby, feed her, change her and she'll sleep for three hours.
 
 WRONG.
 
@@ -34,13 +34,13 @@ WRONG.
 
 On that very day our calm little baby turned into a sleepless, loud baby who refused to cooperate for anything in the world.
 
-**Attempt no. 1:** We go to put her in a wrap. The moment the photographer undressed her, the baby peed on her. And properly, all over the place. Luckily the photographer was clearly ready for this kind of thing and had a change of clothes with her.
+**Attempt no. 1:** We go to put her in a wrap. The moment the photographer undressed her, the baby peed on her. And thoroughly, all over her lap. Luckily the photographer was clearly ready for this kind of thing and had a change of clothes with her.
 
 **Attempt no. 2:** Another wrap. She was all wrapped up but extremely fussy, so we decided a bit of milk would help. And as luck would have it: the second she snuggled in, she started pooping. The whole wrap had to come off.
 
 The photographer took it all with humour. I was a bit embarrassed, and the tiredness probably didn't help either.
 
-**Attempt no. 3:** The baby was still wide awake and refused to sleep no matter what. So we tried to get at least a few shots with us. The parents as plan B.
+**Attempt no. 3:** Malinka was still wide awake and refused to sleep no matter what. So we tried to get at least a few shots with us. The parents as plan B.
 
 **Attempt no. 4:** And then, finally, sleep! Time for another wrap and FINALLY some of those adorable baby shots. She pooped on this wrap too.
 

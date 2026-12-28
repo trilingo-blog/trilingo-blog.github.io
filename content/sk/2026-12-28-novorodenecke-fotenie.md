@@ -26,7 +26,7 @@ Nuž, na túto možnosť je už neskoro. Bábätko je tu a má šesť dní. A č
 
 Napísala som najprv jednej fotografke a potom ďalším dvom, či sa v ich kalendári náhodou ešte nenájde miesto. Vďakabohu, jedna ochotná nám ponúkla termín deň pred Vianocami. Celá šťastná som súhlasila a už som sa len informovala, čo máme nachystať my.
 
-V hlave som mala jasný plán: naša malá je dobré bábo, stačí ju nakŕmiť, prebaliť a bude spinkať aj tri hodiny.
+V hlave som mala jasný plán: Malinka je dobré bábo, stačí ju nakŕmiť, prebaliť a bude spinkať aj tri hodiny.
 
 OMYL.
 
@@ -34,13 +34,13 @@ OMYL.
 
 Práve v tento deň sa naše pokojné bábätko zmenilo na nespavé a hlasné bábätko, ktoré nechcelo za nič na svete spolupracovať.
 
-**Pokus č. 1:** Ideme ju dať do šatky. Hneď ako ju fotografka vyzliekla, malá ju pocikala. A tak poriadne, že to bolo všade. Vďakabohu, fotografka bola na takéto veci zjavne pripravená a mala so sebou veci na prezlečenie.
+**Pokus č. 1:** Ideme ju dať do šatky. Hneď ako ju fotografka vyzliekla, malá ju pocikala. A tak fajnovo, že to mala po celom rozkroku. Vďakabohu, fotografka bola na takéto veci zjavne pripravená a mala so sebou veci na prezlečenie.
 
 **Pokus č. 2:** Ďalšia šatka. Malá bola zabalená, ale brutálne nervózna, tak sme usúdili, že jej najlepšie pomôže trochu mlieka. A čo čert nechcel: hneď ako sa pritúlila, začala kakať. Celá šatka išla dole.
 
 Fotografka to celé brala s humorom. Mne bolo trochu trápne a asi aj únava urobila svoje.
 
-**Pokus č. 3:** Malá bola stále hore a za nič na svete nechcela spať. Tak sme skúsili urobiť aspoň nejaké zábery s nami. Rodičia ako záložný plán.
+**Pokus č. 3:** Malinka bola stále hore a za nič na svete nechcela spať. Tak sme skúsili urobiť aspoň nejaké zábery s nami. Rodičia ako záložný plán.
 
 **Pokus č. 4:** A vtom konečne prišiel spánok! Na rad prišla ďalšia šatka a KONEČNE aj tie roztomilé bábätkovské zábery. Aj túto šatku okakala.
 
