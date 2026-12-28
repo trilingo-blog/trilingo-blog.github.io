@@ -1,5 +1,9 @@
 {
   "author": "Kixy",
+  "comments": {
+    "supabaseUrl": "https://cwysumiptrpykkudpevb.supabase.co",
+    "supabaseKey": "sb_publishable__q642TgU9BvfkOr5RampAg_b9BGEaQP"
+  },
   "languages": {
     "sk": {
       "label": "SK",
@@ -35,14 +39,6 @@
         "sk": "Bežné dni, nebežné situácie. Občas dojemné, väčšinou smiešne.",
         "en": "Ordinary days, not-so-ordinary moments. Sometimes touching, mostly funny.",
         "es": "Días normales, momentos no tan normales. A veces tiernos, casi siempre graciosos."
-      }
-    },
-    "pregnancy": {
-      "emoji": "🤰", "sk": "Tehotenstvo", "en": "Pregnancy", "es": "Embarazo",
-      "desc": {
-        "sk": "Chute na uhorky o polnoci a ďalšie vedecky nepotvrdené poznatky.",
-        "en": "Midnight pickle cravings and other scientifically unconfirmed findings.",
-        "es": "Antojos de pepinillos a medianoche y otros hallazgos sin confirmar por la ciencia."
       }
     },
     "languages": {

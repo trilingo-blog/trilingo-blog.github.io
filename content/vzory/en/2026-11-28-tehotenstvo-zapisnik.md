@@ -1,7 +1,7 @@
 ---
 title: "Pregnancy journal: midnight pickles and other joys"
 date: 2026-11-28
-category: pregnancy
+category: diary
 summary: A template for pregnancy entries. With humour, because otherwise we'd lose our minds.
 slug: my-pregnancy-journal
 image: 

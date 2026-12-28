@@ -117,4 +117,72 @@
     render();
     if (!q.value && window.matchMedia('(hover: hover)').matches) q.focus();
   }
+  /* ---- Komentáre a srdiečka (Supabase) ---- */
+  var cm = $('[data-comments]');
+  if (cm && window.fetch) {
+    var api = cm.getAttribute('data-url').replace(/\/+$/, '') + '/rest/v1/';
+    var postKey = cm.getAttribute('data-key');
+    var txt = JSON.parse(cm.getAttribute('data-i18n'));
+    var hdr = { apikey: cm.getAttribute('data-apikey'), 'Content-Type': 'application/json' };
+    var list = $('[data-comment-list]', cm);
+    var total = $('[data-comment-total]', cm);
+    var likeBtn = $('[data-like]', cm);
+    var likeCount = $('[data-like-count]', cm);
+    var likedKey = 'liked:' + postKey;
+    var req = function (path, opts) {
+      return fetch(api + path, Object.assign({ headers: hdr }, opts)).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.status === 204 || r.status === 201 ? null : r.json();
+      });
+    };
+    var fmt = function (d) {
+      try { return new Date(d).toLocaleDateString(document.documentElement.lang, { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return ''; }
+    };
+    var setLikes = function (n) { likeCount.textContent = n > 0 ? n : ''; };
+    var setLiked = function (on) { likeBtn.classList.toggle('on', on); likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false'); };
+
+    req('comments?select=name,body,created_at&post_key=eq.' + encodeURIComponent(postKey) + '&order=created_at.asc')
+      .then(function (rows) {
+        total.textContent = rows.length ? rows.length : '';
+        list.innerHTML = rows.length
+          ? rows.map(function (c) {
+              return '<li class="comment"><p class="comment-head"><strong>' + esc(c.name) + '</strong><time>' + esc(fmt(c.created_at)) + '</time></p>' +
+                '<p class="comment-body">' + esc(c.body).replace(/\n/g, '<br>') + '</p></li>';
+            }).join('')
+          : '<li class="comment-empty">' + esc(txt.empty) + '</li>';
+      })
+      .catch(function () { list.innerHTML = '<li class="comment-empty">' + esc(txt.loadError) + '</li>'; });
+
+    setLiked(!!store.get(likedKey));
+    req('likes?select=count&post_key=eq.' + encodeURIComponent(postKey))
+      .then(function (rows) { setLikes(rows.length ? rows[0].count : 0); })
+      .catch(function () {});
+    likeBtn.addEventListener('click', function () {
+      if (store.get(likedKey)) return;
+      store.set(likedKey, true);
+      setLiked(true);
+      setLikes((parseInt(likeCount.textContent, 10) || 0) + 1);
+      req('rpc/like_post', { method: 'POST', body: JSON.stringify({ p_key: postKey }) })
+        .then(function (n) { if (typeof n === 'number') setLikes(n); })
+        .catch(function () { store.del(likedKey); setLiked(false); setLikes((parseInt(likeCount.textContent, 10) || 1) - 1); });
+    });
+
+    var form = $('[data-comment-form]', cm);
+    var status = $('[data-comment-status]', cm);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (form.website.value) return; /* robot */
+      var btn = $('button[type=submit]', form);
+      btn.disabled = true;
+      status.textContent = txt.sending;
+      req('comments', {
+        method: 'POST',
+        headers: Object.assign({ Prefer: 'return=minimal' }, hdr),
+        body: JSON.stringify({ post_key: postKey, lang: cm.getAttribute('data-lang'), name: form.name.value.trim(), body: form.body.value.trim() }),
+      })
+        .then(function () { form.reset(); status.textContent = txt.sent; })
+        .catch(function () { status.textContent = txt.error; })
+        .then(function () { btn.disabled = false; });
+    });
+  }
 })();

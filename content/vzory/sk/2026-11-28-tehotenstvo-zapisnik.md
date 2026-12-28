@@ -1,7 +1,7 @@
 ---
 title: Tehotenský zápisník: uhorky o polnoci a iné radosti
 date: 2026-11-28
-category: pregnancy
+category: diary
 summary: Šablóna na tehotenské zápisky. S humorom, lebo inak by sme sa zbláznili.
 slug: moj-tehotensky-zapisnik
 image: 

@@ -21,7 +21,7 @@ V termináli (vo VS Code: *Terminal → New Terminal*):
 node blog.js new recipes "Španielska tortilla" "Spanish tortilla"
 ```
 
-Kategórie: `recipes` (recepty), `diary` (denník), `pregnancy` (tehotenstvo), `languages` (trojjazyčné deti).
+Kategórie: `recipes` (recepty), `diary` (denník), `languages` (trojjazyčné deti).
 
 Vzniknú dva súbory v `content/sk/` a `content/en/`. Otvor ich a píš. Anglická verzia je označená ako koncept (`draft: true`); zverejní sa, až keď ten riadok zmažeš.
 
@@ -88,3 +88,23 @@ Neskôr si môžeš kúpiť vlastnú doménu (napr. `trilingo.sk`) a pripojiť j
 2. Vytvor priečinok `content/es/` a články pomenuj rovnako ako slovenské.
 
 Texty rozhrania v španielčine sú už pripravené.
+
+## Komentáre a srdiečka ❤️
+
+Komentáre a lajky sa ukladajú do bezplatnej databázy [Supabase](https://supabase.com). Čitatelia sa nemusia registrovať, stačí meno a text.
+
+**Nastavenie (raz):**
+1. Založ si účet na supabase.com a vytvor nový projekt (región napr. Frankfurt).
+2. V projekte otvor **SQL Editor → New query**, vlož celý obsah súboru `supabase/setup.sql` a klikni **Run**.
+3. V **Project Settings → API** (alebo **Connect**) skopíruj **Project URL** a **anon / publishable** kľúč.
+   Ten je verejný a smie byť na webe. **Nikdy nepoužívaj `service_role` ani `secret` kľúč!**
+4. Vlož ich do `site.config.json`:
+   ```json
+   "comments": { "supabaseUrl": "https://xxxx.supabase.co", "supabaseKey": "tvoj-anon-kluc" }
+   ```
+5. `node blog.js publish`
+
+**Schvaľovanie komentárov:** Supabase → **Table Editor → comments**. Nový komentár má `approved = false`.
+Ak ho chceš zverejniť, zaškrtni `approved`. Ak je to spam, riadok vymaž.
+
+Komentáre k jednému článku sú spoločné pre všetky tri jazyky. Kým sú kľúče v `site.config.json` prázdne, sekcia sa na blogu nezobrazí.

@@ -9,7 +9,7 @@
     node blog.js new <kategória> "Slovenský názov" ["English title"]
                                                          vytvorí nový článok (SK aj EN súbor)
 
-  Kategórie: pozri site.config.json (recipes, diary, pregnancy, languages).
+  Kategórie: pozri site.config.json (recipes, diary, languages).
   Nový jazyk (napr. španielčina "es"): pridaj ho do "languages" v site.config.json
   a vytvor priečinok content/es/ – texty rozhrania pre sk, en aj es sú už pripravené nižšie.
 
@@ -37,6 +37,10 @@ const UI = {
     checkHint: 'Ťukaj a odškrtávaj – nech vieš, kde si skončila, aj keď ťa niekto (alebo niečo) vyruší.', reset: 'Začať odznova',
     share: 'Pošli to ďalej', copied: 'Odkaz skopírovaný ✓', toc: 'Čo ťa tu čaká', newer: 'Novší článok', older: 'Starší článok',
     toTop: 'Späť hore', hello: 'Ahoj, ¡hola, hello! 👋', menu: 'Témy', close: 'Zavrieť', language: 'Jazyk',
+    like: 'Páčilo sa mi to', comments: 'Komentáre', noComments: 'Zatiaľ ticho. Napíš prvý komentár!',
+    cName: 'Meno alebo prezývka', cBody: 'Tvoj komentár', cSend: 'Odoslať komentár', cSending: 'Posielam…',
+    cSent: 'Ďakujem! 💛 Komentár sa zobrazí, keď ho schválim.', cError: 'Ups, niečo sa pokazilo. Skús to o chvíľu znova.',
+    cLoadError: 'Komentáre sa teraz nepodarilo načítať.',
     minRead: (n) => `☕ ${n} min čítania`,
     count: (n) => (n === 1 ? '1 článok' : n >= 2 && n <= 4 ? `${n} články` : `${n} článkov`),
   },
@@ -51,6 +55,10 @@ const UI = {
     checkHint: 'Tap to tick things off – so you know where you were when someone (or something) interrupts.', reset: 'Start over',
     share: 'Pass it on', copied: 'Link copied ✓', toc: "What's coming up", newer: 'Newer post', older: 'Older post',
     toTop: 'Back to top', hello: 'Ahoj, ¡hola, hello! 👋', menu: 'Topics', close: 'Close', language: 'Language',
+    like: 'I loved this', comments: 'Comments', noComments: 'All quiet so far. Be the first to say something!',
+    cName: 'Name or nickname', cBody: 'Your comment', cSend: 'Post comment', cSending: 'Sending…',
+    cSent: 'Thank you! 💛 Your comment will appear once I approve it.', cError: 'Oops, something went wrong. Try again in a moment.',
+    cLoadError: "Comments couldn't be loaded right now.",
     minRead: (n) => `☕ ${n} min read`,
     count: (n) => (n === 1 ? '1 post' : `${n} posts`),
   },
@@ -65,6 +73,10 @@ const UI = {
     checkHint: 'Toca para tachar – así sabrás dónde ibas cuando alguien (o algo) te interrumpa.', reset: 'Empezar de nuevo',
     share: 'Pásalo', copied: 'Enlace copiado ✓', toc: 'Lo que te espera', newer: 'Entrada más reciente', older: 'Entrada anterior',
     toTop: 'Volver arriba', hello: 'Ahoj, ¡hola, hello! 👋', menu: 'Temas', close: 'Cerrar', language: 'Idioma',
+    like: 'Me ha encantado', comments: 'Comentarios', noComments: 'De momento, silencio. ¡Rompe el hielo!',
+    cName: 'Nombre o apodo', cBody: 'Tu comentario', cSend: 'Enviar comentario', cSending: 'Enviando…',
+    cSent: '¡Gracias! 💛 Tu comentario aparecerá en cuanto lo apruebe.', cError: 'Uy, algo ha fallado. Inténtalo de nuevo en un momento.',
+    cLoadError: 'Ahora mismo no se han podido cargar los comentarios.',
     minRead: (n) => `☕ ${n} min de lectura`,
     count: (n) => (n === 1 ? '1 entrada' : `${n} entradas`),
   },
@@ -555,6 +567,29 @@ function renderBody(ctx, item) {
   return { intro, recipe, toc };
 }
 
+function commentsSection(ctx, post) {
+  const c = ctx.config.comments || {};
+  if (!c.supabaseUrl || !c.supabaseKey) return '';
+  const t = ui(ctx.lang);
+  const i18n = JSON.stringify({ sending: t.cSending, sent: t.cSent, error: t.cError, loadError: t.cLoadError, empty: t.noComments });
+  return `<section class="comments" id="comments" data-comments data-key="${esc(post.key)}" data-lang="${ctx.lang}"
+    data-url="${esc(c.supabaseUrl)}" data-apikey="${esc(c.supabaseKey)}" data-i18n="${esc(i18n)}">
+    <button type="button" class="like-btn" data-like aria-pressed="false">
+      <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.8 3.7 4.5 7.1 4.5c2 0 3.5 1.1 4.9 2.9 1.4-1.8 2.9-2.9 4.9-2.9 3.4 0 5.6 3.3 4.4 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg>
+      <span>${esc(t.like)}</span><span class="like-count" data-like-count></span>
+    </button>
+    <h2 class="section-title">${esc(t.comments)} <span class="comment-total" data-comment-total></span></h2>
+    <ol class="comment-list" data-comment-list></ol>
+    <form class="comment-form" data-comment-form>
+      <label>${esc(t.cName)}<input name="name" maxlength="40" required autocomplete="nickname"></label>
+      <label>${esc(t.cBody)}<textarea name="body" maxlength="2000" rows="4" required></textarea></label>
+      <label class="hp" aria-hidden="true">Web<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button type="submit" class="btn btn-primary">${esc(t.cSend)}</button>
+      <p class="comment-status" data-comment-status role="status"></p>
+    </form>
+  </section>`;
+}
+
 function renderPost(ctx, post) {
   const t = ui(ctx.lang);
   const posts = ctx.site[ctx.lang].posts;
@@ -587,6 +622,7 @@ ${intro}
     ${translationLinks(ctx, post)}
     <a href="index.html">${esc(t.back)}</a>
   </footer>
+  ${commentsSection(ctx, post)}
   ${newer || older ? `<nav class="prevnext">
     ${newer ? `<a class="pn" href="${newer.slug}.html"><small>← ${esc(t.newer)}</small><strong>${esc(newer.title)}</strong></a>` : '<span></span>'}
     ${older ? `<a class="pn pn-older" href="${older.slug}.html"><small>${esc(t.older)} →</small><strong>${esc(older.title)}</strong></a>` : ''}
